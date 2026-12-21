@@ -1,0 +1,1028 @@
+/* Sets the website's default typography, colours and page spacing. */
+body {
+  margin: 0;
+  background-color: #F8F7F3;
+  color: #182235;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Arranges the logo, navigation links and contact button in one row. */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 7%;
+}
+
+/* Gives the studio logo a strong, distinctive appearance. */
+.brand-logo {
+  color: #182235;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  text-decoration: none;
+}
+
+/* Highlights the small accent beside the studio name. */
+.brand-logo span {
+  color: #D66C4A;
+}
+
+/* Places the navigation links neatly beside one another. */
+.main-navigation {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+/* Styles the navigation links. */
+.main-navigation a {
+  color: #596274;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Changes a navigation link's colour when visitors hover over it. */
+.main-navigation a:hover {
+  color: #D66C4A;
+}
+
+/* Styles the contact link as a prominent button. */
+.header-cta {
+  padding: 11px 22px;
+  border-radius: 999px;
+  background-color: #182235;
+  color: #FFFFFF;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* Gives the header contact button a consistent interactive effect. */
+.header-cta:hover {
+    background-color: #C4512F;
+    transform: translateY(-2px);
+}
+
+/* Makes keyboard focus clearly visible on all website links. */
+a:focus-visible {
+  outline: 3px solid #D66C4A;
+  outline-offset: 4px;
+}
+
+
+/* Creates a spacious, centred introduction below the website header. */
+.hero-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 100px 24px 120px;
+  text-align: center;
+}
+
+/* Styles the small introductory label above the main headline. */
+.hero-eyebrow {
+  color: #B84F32;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+/* Makes the main headline large, bold and visually prominent. */
+.hero-section h1 {
+  max-width: 900px;
+  margin: 20px auto;
+  font-size: clamp(2.7rem, 6vw, 5.2rem);
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+}
+
+/* Highlights the second part of the headline using our accent colour. */
+.hero-section h1 span {
+  color: #D66C4A;
+}
+
+/* Keeps the descriptive paragraph readable and comfortably sized. */
+.hero-description {
+  max-width: 680px;
+  margin: 24px auto 0;
+  color: #667085;
+  font-size: 1.1rem;
+}
+
+/* Places the two action buttons next to each other. */
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 36px;
+}
+
+/* Gives both hero buttons consistent dimensions and rounded edges. */
+.primary-button,
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 26px;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+/* Makes the main action button visually dominant. */
+.primary-button {
+  background-color: #182235;
+  color: #FFFFFF;
+}
+
+/* Adds a subtle effect when visitors hover over the main button. */
+.primary-button:hover {
+  background-color: #C4512F;
+  transform: translateY(-2px);
+}
+
+/* Gives the secondary action button a lighter appearance. */
+.secondary-button {
+  border: 1px solid #D6D3CC;
+  color: #182235;
+  background-color: transparent;
+}
+
+/* Adds a subtle hover effect to the secondary button. */
+.secondary-button:hover {
+  border-color: #182235;
+  transform: translateY(-2px);
+}
+
+
+/* Gives the services section its own spacious layout. */
+.services-section {
+  padding: 100px 7%;
+  background-color: #FFFFFF;
+}
+
+/* Centres the introductory heading and limits its width. */
+.section-heading {
+  max-width: 720px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+/* Styles the small label above section headings. */
+.section-eyebrow {
+  color: #D66C4A;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+/* Improves section label readability on light backgrounds. */
+.services-section .section-eyebrow,
+.portfolio-section .section-eyebrow,
+.pricing-section .section-eyebrow {
+  color: #B84F32;
+}
+
+/* Makes the services heading prominent and readable. */
+.section-heading h2 {
+  margin: 16px 0;
+  color: #182235;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+
+/* Styles the introductory paragraph. */
+.section-heading > p:last-child {
+  color: #667085;
+  font-size: 1.05rem;
+}
+
+/* Arranges the four service cards in a responsive grid. */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Creates the individual service cards. */
+.service-card {
+  padding: 34px;
+  border: 1px solid #EAE8E2;
+  border-radius: 16px;
+  background-color: #F8F7F3;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Gives a card a subtle lift when visitors hover over it. */
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(24, 34, 53, 0.08);
+}
+
+/* Highlights each service's number. */
+.service-number {
+  color: #B84F32;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+/* Styles the title of each service. */
+.service-card h3 {
+  margin: 18px 0 10px;
+  color: #182235;
+  font-size: 1.3rem;
+}
+
+/* Keeps the service descriptions comfortable to read. */
+.service-card p {
+  margin: 0;
+  color: #667085;
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+
+
+/* Adapts the services layout for smaller screens. */
+@media (max-width: 650px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-section {
+    padding: 75px 6%;
+  }
+
+  .service-card {
+    padding: 26px;
+  }
+
+  .section-heading {
+    margin-bottom: 38px;
+  }
+}
+
+
+/* Gives the portfolio section a spacious, warm background. */
+.portfolio-section {
+  padding: 100px 7%;
+  background-color: #F8F7F3;
+}
+
+/* Arranges the portfolio projects into three equal columns. */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Creates a clean container around each portfolio project. */
+.portfolio-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #EAE8E2;
+  border-radius: 16px;
+  background-color: #FFFFFF;
+}
+
+/* Establishes the layout shared by all three project previews. */
+.project-preview {
+  min-height: 250px;
+  flex: 1;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+/* Gives the salon concept a soft, elegant visual identity. */
+.salon-preview {
+  background: linear-gradient(135deg, #F4DCD8, #E9B9AA);
+  color: #563A3B;
+}
+
+/* Gives the barbershop concept a bold, dark appearance. */
+.barber-preview {
+  background: linear-gradient(135deg, #182235, #39465B);
+  color: #FFFFFF;
+}
+
+/* Gives the beauty catalogue a fresh, refined appearance. */
+.catalogue-preview {
+  background: linear-gradient(135deg, #E2E9DD, #C4D2BD);
+  color: #344535;
+}
+
+/* Makes the main preview message visually prominent. */
+.project-preview h3 {
+  margin: 0;
+  font-size: 1.9rem;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+
+/* Styles the supporting message inside each preview. */
+.project-preview p {
+  margin: 12px 0 20px;
+  font-size: 0.9rem;
+}
+
+/* Adds comfortable spacing around each project's description. */
+.project-details {
+  padding: 25px;
+}
+
+/* Highlights the type of project being displayed. */
+.project-category {
+  color: #B84F32;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+/* Styles the portfolio project title. */
+.project-details h3 {
+  margin: 10px 0;
+  color: #182235;
+  font-size: 1.2rem;
+}
+
+/* Keeps the project description easy to read. */
+.project-details p:last-child {
+  margin-bottom: 0;
+  color: #667085;
+  font-size: 0.93rem;
+  line-height: 1.7;
+}
+
+/* Reduces the number of columns on medium-sized screens. */
+@media (max-width: 900px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Stacks portfolio cards vertically on smaller screens. */
+@media (max-width: 650px) {
+  .portfolio-section {
+    padding: 75px 6%;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Gives the pricing section its own visual space. */
+.pricing-section {
+  padding: 100px 7%;
+  background-color: #fff;
+}
+
+/* Arranges the three packages in a responsive grid. */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Defines the shared appearance of each package. */
+.pricing-card {
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+  border: 1px solid #EAE8E2;
+  border-radius: 16px;
+  background-color: #F8F7F3;
+}
+
+/* Gives the middle package a subtle visual distinction. */
+.featured-pricing {
+  border: 2px solid #D66C4A;
+  background-color: #fff;
+}
+
+/* Styles the small package label. */
+.pricing-name {
+  color: #B84F32;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+/* Makes the package price easy to notice. */
+.pricing-card h3 {
+  margin: 12px 0;
+  color: #182235;
+  font-size: 2rem;
+  letter-spacing: -.04em;
+}
+
+/* Styles the short package explanation. */
+.pricing-description {
+  min-height: 72px;
+  color: #667085;
+  font-size: .95rem;
+}
+
+/* Keeps package inclusions readable and consistent. */
+.pricing-card ul {
+  display: grid;
+  gap: 12px;
+  margin: 22px 0 30px;
+  padding-left: 20px;
+  color: #596274;
+  font-size: .93rem;
+}
+
+/* Positions the call-to-action at the bottom of each card. */
+.pricing-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: auto;
+  padding: 0 20px;
+  border-radius: 999px;
+  background-color: #182235;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color .2s ease, transform .2s ease;
+}
+
+.pricing-button:hover {
+  background-color: #C4512F;
+  transform: translateY(-2px);
+}
+
+/* Clarifies that the displayed prices are introductory test prices. */
+.pricing-note {
+  max-width: 760px;
+  margin: 32px auto 0;
+  color: #667085;
+  font-size: .85rem;
+  text-align: center;
+}
+
+/* Stacks the packages on smaller screens. */
+@media (max-width: 900px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+  }
+
+  .pricing-description {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 650px) {
+  .pricing-section {
+    padding: 75px 6%;
+  }
+
+  .pricing-card {
+    padding: 26px;
+  }
+}
+
+/* Creates a strong closing section that encourages enquiries. */
+.contact-section {
+  padding: 110px 7%;
+  background-color: #182235;
+  color: #fff;
+}
+
+/* Keeps the contact message focused and centred. */
+.contact-content {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-content h2 {
+  margin: 18px 0;
+  font-size: clamp(2rem, 4.5vw, 3.5rem);
+  line-height: 1.15;
+  letter-spacing: -.04em;
+}
+
+.contact-content > p:not(.section-eyebrow) {
+  max-width: 620px;
+  margin: 0 auto;
+  color: #C6CBD4;
+  font-size: 1.05rem;
+}
+
+/* Styles the WhatsApp enquiry button. */
+.contact-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  margin-top: 32px;
+  padding: 0 28px;
+  border-radius: 999px;
+  background-color: #C4512F;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color .2s ease, transform .2s ease;
+}
+
+.contact-button:hover {
+  background-color: #BF5738;
+  transform: translateY(-2px);
+}
+
+/* Identifies the temporary contact link during development. */
+.contact-note {
+  display: block;
+  margin-top: 14px;
+  color: #AEB6C4;
+  font-size: .8rem;
+}
+
+/* Gives the website a clean and professional closing section. */
+.site-footer {
+  padding: 65px 7% 24px;
+  background-color: #111A2A;
+  color: #fff;
+}
+
+/* Arranges the studio information and navigation side by side. */
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-bottom: 45px;
+}
+
+/* Limits the width of the studio description. */
+.footer-brand {
+  max-width: 350px;
+}
+
+.footer-brand .brand-logo {
+  color: #fff;
+}
+
+.footer-brand p {
+  margin-top: 16px;
+  color: #AEB6C4;
+  font-size: .95rem;
+}
+
+/* Organises the footer navigation links. */
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.footer-links h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+}
+
+.footer-links a,
+.footer-bottom a {
+  color: #AEB6C4;
+  font-size: .9rem;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+.footer-links a:hover,
+.footer-bottom a:hover {
+  color: #D66C4A;
+}
+
+/* Separates the copyright information from the main footer content. */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 22px;
+  border-top: 1px solid #344052;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #AEB6C4;
+  font-size: .85rem;
+}
+
+/* Stacks footer content neatly on smaller screens. */
+@media (max-width: 650px) {
+  .site-footer {
+    padding: 55px 6% 22px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 35px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
+
+/* Reorganises the header to fit comfortably on mobile screens. */
+@media (max-width: 650px) {
+  .site-header {
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 18px 6%;
+  }
+
+  .main-navigation {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+  }
+
+  .main-navigation a {
+    font-size: .85rem;
+  }
+
+  .header-cta {
+    padding: 9px 16px;
+    font-size: .8rem;
+  }
+}
+
+/* Builds a miniature salon storefront inside the portfolio card. */
+.salon-storefront {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 20px;
+  border: 1px solid #F0E5E3;
+  border-radius: 12px;
+  background-color: #FFFFFF;
+  color: #563A3B;
+  box-shadow: 0 8px 24px rgba(86, 58, 59, 0.1);
+}
+
+/* Arranges the salon profile image and business name. */
+.salon-storefront-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #756366;
+}
+
+.salon-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #E9B9AA;
+  color: #563A3B;
+  font-weight: 800;
+}
+
+.salon-business-name {
+  margin: 0;
+  color: #563A3B;
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+
+.salon-storefront-header p {
+  margin: 2px 0 0;
+  color: #887476;
+  font-size: .72rem;
+}
+
+/* Highlights the salon's welcome message. */
+.salon-welcome {
+  margin: 18px 0;
+  color: #563A3B;
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+/* Separates the sample services from the profile information. */
+.salon-services {
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #FBF5F3;
+}
+
+.salon-services > p {
+  margin: 0 0 10px;
+  color: #875452;
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+
+/* Keeps each example service on its own line. */
+.salon-service-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 0;
+  border-bottom: 1px solid #F0E5E3;
+  color: #563A3B;
+  font-size: .7rem;
+}
+
+.salon-service-item:last-child {
+  border-bottom: 0;
+}
+
+.salon-service-item span:last-child {
+  color: #756366;
+  text-align: right;
+}
+
+/* Makes the enquiry prompt look like a storefront action. */
+.salon-enquiry {
+  margin-top: 14px;
+  padding: 10px;
+  border-radius: 7px;
+  background-color: #75504F;
+  color: #FFFFFF;
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-align: center;
+}
+
+/* Clearly identifies this portfolio item as a demonstration. */
+.salon-demo-label {
+  display: block;
+  margin-top: 12px;
+  color: #563A3B;
+  font-size: .58rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-align: center;
+}
+
+
+/* Creates a bold promotional poster for the barbershop concept. */
+.barber-poster {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 300px;
+  padding: 22px;
+  border: 1px solid #34445C;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #182235, #293B55);
+  color: #FFFFFF;
+  box-shadow: 0 8px 24px rgba(24, 34, 53, 0.2);
+}
+
+/* Arranges the barbershop name and category. */
+.barber-poster-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.barber-brand {
+  color: #FFFFFF;
+  font-size: .85rem;
+  font-weight: 900;
+  letter-spacing: .12em;
+}
+
+.barber-label {
+  padding: 5px 8px;
+  border: 1px solid #8290A5;
+  border-radius: 4px;
+  color: #C6D0DE;
+  font-size: .55rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+
+/* Establishes the main visual message of the poster. */
+.barber-poster-content {
+  margin: 30px 0;
+}
+
+.barber-eyebrow {
+  margin: 0 0 12px;
+  color: #D8B77A;
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.barber-headline {
+  margin: 0;
+  color: #FFFFFF;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -.04em;
+}
+
+.barber-headline span {
+  display: block;
+  color: #D8B77A;
+}
+
+.barber-description {
+  max-width: 230px;
+  margin: 14px 0 0;
+  color: #C6D0DE;
+  font-size: .78rem;
+  line-height: 1.6;
+}
+
+/* Highlights the booking prompt at the bottom of the poster. */
+.barber-poster-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 6px;
+  background-color: #D8B77A;
+  color: #182235;
+  font-size: .7rem;
+  font-weight: 900;
+  letter-spacing: .08em;
+}
+
+.barber-arrow {
+  font-size: 1.2rem;
+}
+
+/* Identifies the poster as a demonstration rather than client work. */
+.barber-demo-label {
+  display: block;
+  margin-top: 12px;
+  color: #AEBACC;
+  font-size: .55rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-align: center;
+}
+
+
+/* Creates an elegant digital beauty services menu. */
+.beauty-menu {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 20px;
+  border: 1px solid #E9DFE9;
+  border-radius: 12px;
+  background-color: #FFFDFE;
+  color: #493B49;
+  box-shadow: 0 8px 24px rgba(73, 59, 73, 0.1);
+}
+
+/* Arranges the beauty brand and menu category. */
+.beauty-menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.beauty-menu-brand {
+  color: #76536F;
+  font-size: .75rem;
+  font-weight: 900;
+  letter-spacing: .12em;
+}
+
+.beauty-menu-category {
+  color: #6F536A;
+  font-size: .55rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+/* Gives the menu a clear title and introduction. */
+.beauty-menu-intro {
+  margin: 25px 0 20px;
+  text-align: center;
+}
+
+.beauty-menu-title {
+  margin: 0 0 7px;
+  color: #8A5575;
+  font-size: .6rem;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+
+.beauty-menu-intro p {
+  margin: 0;
+  color: #493B49;
+  font-size: 1.35rem;
+  letter-spacing: -.03em;
+}
+
+.beauty-menu-intro span {
+  display: block;
+  margin-top: 5px;
+  color: #6E5B6B;
+  font-size: .7rem;
+}
+
+/* Separates the individual services and their prices. */
+.beauty-menu-list {
+  padding: 5px 12px;
+  border-radius: 8px;
+  background-color: #FAF5F9;
+}
+
+/* Aligns each service description with its price. */
+.beauty-menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #EDE3EB;
+}
+
+.beauty-menu-item:last-child {
+  border-bottom: 0;
+}
+
+.beauty-menu-item div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.beauty-menu-item strong {
+  color: #594457;
+  font-size: .72rem;
+}
+
+.beauty-menu-item > strong {
+  flex-shrink: 0;
+  color: #87506F;
+  text-align: right;
+}
+
+.beauty-menu-item span {
+  color: #6E5B6B;
+  font-size: .62rem;
+}
+
+/* Adds a finishing message beneath the service list. */
+.beauty-menu-footer {
+  margin-top: 16px;
+  color: #87506F;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-align: center;
+}
+
+/* Identifies the menu as a demonstration. */
+.beauty-demo-label {
+  display: block;
+  margin-top: 12px;
+  color: #344535;
+  font-size: .55rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-align: center;
+}
